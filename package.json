@@ -1,0 +1,19 @@
+{
+  "name": "sase-sd",
+  "version": "1.0.0",
+  "description": "Sistema de Atendimento por Senha Eletronica para a disciplina de Sistemas Distribuidos.",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start:srv": "node src/srv.js",
+    "start:ts": "node src/ts.js",
+    "start:ta": "node src/ta.js",
+    "start:tv": "node src/tv.js",
+    "start:ui": "node src/start-ui.js",
+    "start:ui:reset": "node src/start-ui.js --reset true",
+    "reset": "node src/reset.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
